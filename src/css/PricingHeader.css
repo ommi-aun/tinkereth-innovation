@@ -1,0 +1,60 @@
+/* Dedicated CSS for PricingHeader Section */
+
+.pricing-header-section {
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+  background-color: #F7F8FB;
+  border-bottom: 1px solid #f3f4f6;
+}
+
+@media (min-width: 768px) {
+  .pricing-header-section {
+    padding-top: 6rem;
+    padding-bottom: 6rem;
+  }
+}
+
+.pricing-header-container {
+  max-width: 56rem;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.pricing-header-title {
+  font-size: 1.875rem;
+  line-height: 1.25;
+  font-weight: 800;
+  color: #0a0a0a;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+  letter-spacing: -0.025em;
+}
+
+@media (min-width: 768px) {
+  .pricing-header-title {
+    font-size: 3rem;
+  }
+}
+
+.pricing-header-title-accent {
+  color: #484b5f;
+}
+
+.pricing-header-description {
+  font-size: 0.875rem;
+  color: #61647c;
+  line-height: 1.625;
+  max-width: 42rem;
+}
+
+@media (min-width: 768px) {
+  .pricing-header-description {
+    font-size: 1rem;
+  }
+}

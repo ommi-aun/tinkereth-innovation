@@ -1,0 +1,40 @@
+/* Dedicated CSS for AboutDirection Section */
+
+.about-direction-section {
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+}
+
+@media (min-width: 768px) {
+  .about-direction-section {
+    padding-top: 7rem;
+    padding-bottom: 7rem;
+  }
+}
+
+.about-direction-container {
+  max-width: 48rem;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.about-direction-body {
+  font-size: 1rem;
+  line-height: 1.625;
+  color: #61647c;
+  margin-top: 1rem;
+  margin-bottom: 2rem;
+  max-width: 42rem;
+}
+
+@media (min-width: 768px) {
+  .about-direction-body {
+    font-size: 1.125rem;
+  }
+}

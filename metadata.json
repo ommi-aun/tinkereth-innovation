@@ -1,0 +1,6 @@
+{
+  "name": "TinkerEth",
+  "description": "TinkerEth is a secure B2B SaaS platform that helps growing businesses automate workflows, communicate smarter, and turn raw data into clear decisions — with a strict zero-data-retention architecture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

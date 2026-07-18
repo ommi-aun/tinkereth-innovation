@@ -1,0 +1,78 @@
+/* Dedicated CSS for HomeProducts Section */
+
+.home-products-section {
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+}
+
+@media (min-width: 768px) {
+  .home-products-section {
+    padding-top: 8rem;
+    padding-bottom: 8rem;
+  }
+}
+
+.home-products-container {
+  max-width: 64rem;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+.home-products-header {
+  text-align: center;
+  margin-bottom: 4rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.home-products-title {
+  font-size: 1.875rem;
+  line-height: 1.25;
+  font-weight: 800;
+  color: #0a0a0a;
+  margin-top: 1rem;
+  letter-spacing: -0.025em;
+  max-width: 42rem;
+}
+
+@media (min-width: 768px) {
+  .home-products-title {
+    font-size: 2.25rem;
+  }
+  
+  @media (min-width: 1024px) {
+    .home-products-title {
+      font-size: 3rem;
+    }
+  }
+}
+
+.home-products-grid {
+  display: grid;
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+  gap: 2rem;
+}
+
+@media (min-width: 768px) {
+  .home-products-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  
+  @media (min-width: 1024px) {
+    .home-products-grid {
+      gap: 2.5rem;
+    }
+  }
+}
+
+.home-products-grid-item {
+  height: 100%;
+}
+
+.home-products-footer-action {
+  text-align: center;
+  margin-top: 3rem;
+}

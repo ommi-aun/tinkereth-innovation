@@ -1,0 +1,145 @@
+/* Dedicated CSS for HomePrivacy Section */
+
+.home-privacy-section {
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+  background-color: #121316;
+  color: #FFFFFF;
+  position: relative;
+  overflow: hidden;
+  border-bottom: 1px solid #000000;
+}
+
+@media (min-width: 768px) {
+  .home-privacy-section {
+    padding-top: 7rem;
+    padding-bottom: 7rem;
+  }
+}
+
+.home-privacy-overlay {
+  position: absolute;
+  inset: 0;
+  opacity: 0.03;
+  pointer-events: none;
+}
+
+.home-privacy-container {
+  max-width: 64rem;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+.home-privacy-header {
+  max-width: 48rem;
+  margin-bottom: 4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.home-privacy-title {
+  font-size: 1.875rem;
+  line-height: 1.25;
+  font-weight: 800;
+  color: #FFFFFF;
+  letter-spacing: -0.025em;
+}
+
+@media (min-width: 768px) {
+  .home-privacy-title {
+    font-size: 2.25rem;
+  }
+  
+  @media (min-width: 1024px) {
+    .home-privacy-title {
+      font-size: 3rem;
+    }
+  }
+}
+
+.home-privacy-title-span {
+  color: #9A9CA6;
+}
+
+.home-privacy-desc {
+  color: #9A9CA6;
+  font-size: 1rem;
+  line-height: 1.625;
+  margin-top: 0.5rem;
+}
+
+@media (min-width: 768px) {
+  .home-privacy-desc {
+    font-size: 1.125rem;
+  }
+}
+
+.home-privacy-pillars-grid {
+  display: grid;
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+}
+
+@media (min-width: 768px) {
+  .home-privacy-pillars-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.home-privacy-pillar-card {
+  background-color: #202126;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 1rem;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.home-privacy-pillar-icon-container {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 9999px;
+  background-color: rgba(255, 255, 255, 0.05);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.home-privacy-pillar-title {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: #FFFFFF;
+}
+
+.home-privacy-pillar-desc {
+  font-size: 0.875rem;
+  color: #9A9CA6;
+  line-height: 1.625;
+}
+
+.home-privacy-footer {
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  padding-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: center;
+}
+
+@media (min-width: 640px) {
+  .home-privacy-footer {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}
+
+.home-privacy-footer-text {
+  font-size: 0.75rem;
+  color: #9A9CA6;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+}
